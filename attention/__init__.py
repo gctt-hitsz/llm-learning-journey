@@ -1,7 +1,11 @@
 from .attention_single_head import Attention as SingleHeadAttention
+from .attention_multi_head import Attention as MultiHeadAttention
+
+
 
 _ATTENTION_REGISTRY = {
     "single": SingleHeadAttention,
+    "mha": MultiHeadAttention
 }
 
 

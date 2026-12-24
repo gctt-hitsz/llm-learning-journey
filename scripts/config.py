@@ -10,3 +10,5 @@ class TransformerConfig:
     ffn_dim: int = 4 * hidden_dim
     bias: bool = True
     norm_first: bool = False     # False = Post-Norm
+
+    num_head: int = 1

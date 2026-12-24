@@ -10,10 +10,12 @@ small_cfg = TransformerConfig(
     ffn_dim=256,      # 若 config 里有默认值可删
     bias=True,        # 若 config 里有默认值可删
     norm_first=False,
+
+    num_head=8
 )
 
 # 在这里切换具体实现
-ATTENTION_TYPE = "single"
+ATTENTION_TYPE = "mha"
 FFN_TYPE = "gelu"
 
 model = Transformer(small_cfg, attention_type=ATTENTION_TYPE, ffn_type=FFN_TYPE)
